@@ -1,0 +1,197 @@
+
+.header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position:sticky;
+    padding: 10px 20px;
+    top:0;
+    height: 25px;
+    background-color: #212121;
+    z-index: 100;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.header-left h1{
+  color:#ffffff;
+  font-weight: bold;
+  font-family: sans-serif;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 2.5);
+}
+
+
+.search-form{
+    width:500px;
+    max-width: 600px;
+    height:35px;
+    display:flex;
+    border:1px solid #303030;
+    border-radius:40px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.search-form:focus-within {
+  box-shadow: 0 0 0 2px #1c62b9; /* Adds a blue glow around the form */
+  background: rgba(255, 255, 255, 0.25); /* Slightly brighten on focus */
+}
+
+.search-input{
+    padding-left:20px ;
+    width:100%;
+    border:none;
+    background-color: transparent;
+    color:white;
+    font-size:16px;
+    outline: none;
+    
+}
+
+.search-input::placeholder {
+  color: #ddd;
+  opacity: 1;
+}
+
+.search-input:focus{
+    outline:none;
+    border: 1px solid #1c62b9;
+    border-top-left-radius: 40px ;
+    border-bottom-left-radius: 40px ;
+}
+
+.search-button{
+    padding:0 20px;
+    border:none;
+    background-color: transparent;
+    cursor:pointer;
+}
+
+.search-button svg{
+    fill:#eee;
+}
+
+.search-button :hover svg{
+  fill: white;
+}
+
+
+.header-left, .header-right{
+  flex:1;
+}
+
+.header-center {
+  display: flex;
+  justify-content: center;
+}
+
+.header{
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    position:sticky;
+    padding: 10px 20px;
+    top:0;
+    height: 25px;
+    background-color: #212121;
+    z-index: 100;
+    border-radius: 15px;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.header-left h1{
+  color:#ffffff;
+  font-weight: bold;
+  font-family: sans-serif;
+  text-shadow: 2px 2px 5px rgba(0, 0, 0, 2.5);
+}
+
+
+.search-form{
+    width:500px;
+    max-width: 600px;
+    height:35px;
+    display:flex;
+    border:1px solid #303030;
+    border-radius:40px;
+    overflow: hidden;
+    background: rgba(255, 255, 255, 0.08);
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.search-form:focus-within {
+  box-shadow: 0 0 0 2px #cacaca; /* Adds a blue glow around the form */
+  background: rgba(255, 255, 255, 0.25); /* Slightly brighten on focus */
+}
+
+.search-input{
+    padding-left:20px ;
+    width:100%;
+    border:none;
+    background-color: transparent;
+    color:white;
+    font-size:16px;
+    outline: none;
+    
+}
+
+.search-input::placeholder {
+  color: #ddd;
+  opacity: 1;
+}
+
+.search-input:focus{
+    outline:none;
+    border: 1px solid transparent;
+    border-top-left-radius: 40px ;
+    border-bottom-left-radius: 40px ;
+}
+
+.search-button{
+    padding:0 20px;
+    border:none;
+    background-color: transparent;
+    cursor:pointer;
+}
+
+.search-button:hover{
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.search-button svg{
+    fill:#eee;
+}
+
+.search-button :hover svg{
+  fill: white;
+}
+
+
+.header-left .header-right{
+  flex:1;
+}
+
+.header-center {
+  display: flex;
+  justify-content: center;
+}
+
+.header-right {
+  display: flex;
+  justify-content: flex-end;
+}

@@ -1,0 +1,67 @@
+.results-section{
+    display: grid;
+    margin:40px 20px 40px 20px;
+    gap:2rem;
+    padding: 2rem;
+    border-radius:20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+
+    opacity: 0;
+    transform: translateY(50px); /* Start 50px lower */
+    transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.results-section.visible {
+  opacity: 1;
+  transform: translateY(0); /* Move to its final position */
+}
+
+.results-section.exiting {
+  opacity: 0;
+  transform: translateY(-50px); /* EXIT: Invisible and higher up */
+}
+
+.weather-card{
+    margin: auto;
+    padding:2rem;
+    width:500px;
+    border-radius:20px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    text-align: center;
+    text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+}
+
+.weather-card h2{
+    margin-top:0;
+    font-size: 1.8rem;
+}
+
+.weather-card .temp{
+    font-size: 4rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+}
+
+.weather-card .description{
+    text-transform: capitalize;
+    font-size:1.2rem;
+}
+
+.photo-gallery{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+    gap:1rem;
+}
+
+.photo-gallery img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 15px;
+}
