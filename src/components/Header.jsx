@@ -22,7 +22,7 @@ const Header = ({onSearch}) => {
                     <form onSubmit={handleSearch} className='search-form'>
                         <input
                             type = 'text'
-                            placeholder='Search'
+                            placeholder='Type the city name!'
                             value = {searchItem}
                             className='search-input'
                             onChange={(e)=>setSearchItem(e.target.value)}
